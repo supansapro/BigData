@@ -1,0 +1,1001 @@
+﻿id,name,age,salary,department
+1,สมชาย ศรีสุข,26,37790,Marketing
+2,สมชาย รักไทย,50,67124,Operations
+3,Emma Johnson,55,"15,851 บาท",IT
+4,John ศรีสุข,39,,Finance
+5,Mary Wilson,20,47722,Finance
+6,พิมพ์ใจ Wilson,41,33233,Sales
+7,พิมพ์ใจ รักไทย,24,$2357,Operations
+8,สุดา Smith,60,"104,593 บาท",Operations
+9,สุดา Brown,28,85765,Operations
+10,กัญญา Smith,21,"19,207 บาท",HR
+11,วิชัย แสงทอง,54,97490,IT
+12,David Lee,26,"88,579 บาท",Marketing
+13,Robert Johnson,43,$1066,Marketing
+14,สมหญิง รักไทย,28,125666,Marketing
+15,David Wilson,51,"87,512 บาท",Sales
+16,มานี Brown,59,$1702,Finance
+17,สมชาย ศรีสุข,29,42894,Operations
+18,James Wilson,41,15149,Marketing
+19,สมชาย รักไทย,37,"46,571 บาท",Marketing
+20,วิชัย Lee,52,48657,Operations
+21,Emma สุขสันต์,56,70521,Marketing
+22,อนันต์ ศรีสุข,60,129845,Marketing
+23,กัญญา แสงทอง,19,75323,Marketing
+24,วิชัย ใจดี,20,33574,Marketing
+25,Sarah แสงทอง,64,138907,IT
+26,Linda แสงทอง,60,126038,Finance
+27,สมหญิง รักไทย,64,$947,IT
+28,Emma Lee,29,"47,742 บาท",Sales
+29,Emma รักไทย,52,39448,IT
+30,Sarah Lee,43,58158,Finance
+31,,47,"106,303 บาท",Operations
+32,Emma Lee,36,"22,665 บาท",Marketing
+33,สมหญิง Smith,55,56270,Sales
+34,วิชัย สุขสันต์,22,76657,Finance
+35,Robert แสงทอง,20,124897,Operations
+36,James Smith,31,97361,IT
+37,ประยุทธ์ ศรีสุข,22,N/A,Marketing
+38,มานี รักไทย,50,"60,745 บาท",Sales
+39,Mary ศรีสุข,52,17050,Operations
+40,พิมพ์ใจ รักไทย,26,"29,029 บาท",Operations
+41,ธนกร ศรีสุข,63,$3315,Operations
+42,James Lee,21,,Finance
+43,สมหญิง ใจดี,26,83670,IT
+44,Emma Johnson,25,N/A,Operations
+45,Emma ใจดี,55,127666,IT
+46,,20,70070,Operations
+47,มานี Smith,44,55515,IT
+48,สุดา Johnson,-5,122928,Operations
+49,กัญญา ศรีสุข,62,,Sales
+50,กัญญา แสงทอง,47,$3860,IT
+51,อนันต์ Johnson,22,88170,HR
+52,David Brown,19,,HR
+53,ธนกร ใจดี,45,$3721,HR
+54,James รักไทย,54,"20,817 บาท",Operations
+55,James Brown,65,66651,HR
+56,John Wilson,25,93727,Marketing
+57,Linda Smith,36,65289,Finance
+58,David สุขสันต์,37,15106,HR
+59,Linda Wilson,38,130909,Operations
+60,Sarah สุขสันต์,36,102867,Sales
+61,กัญญา ศรีสุข,30,,Sales
+62,Sarah Wilson,22,65970,Operations
+63,Sarah Johnson,59,42941,Finance
+64,James Lee,33,46813,Finance
+65,Michael Brown,56,$3593,Finance
+66,James Johnson,53,56722,Operations
+67,Michael ศรีสุข,58,"116,931 บาท",Marketing
+68,กัญญา ศรีสุข,63,"50,614 บาท",HR
+69,Emma รักไทย,32,$1125,Operations
+70,Linda Johnson,47,69220,Finance
+71,Robert ใจดี,54,$524,HR
+72,David Johnson,65,72812,Finance
+73,Linda Lee,-5,120989,Operations
+74,Michael สุขสันต์,52,N/A,Finance
+75,สมชาย รักไทย,26,62639,Sales
+76,John แสงทอง,39,114385,HR
+77,Linda ศรีสุข,48,N/A,Marketing
+78,Mary แสงทอง,59,N/A,Sales
+79,อนันต์ ใจดี,33,,Operations
+80,อนันต์ Lee,41,"94,593 บาท",Operations
+81,สุดา ศรีสุข,19,113384,Finance
+82,อนันต์ รักไทย,58,"106,382 บาท",HR
+83,Olivia รักไทย,54,106017,Marketing
+84,Mary รักไทย,39,N/A,Finance
+85,มานี Johnson,58,135517,Operations
+86,สุดา Brown,35,141745,Finance
+87,Robert ศรีสุข,33,37718,HR
+88,กัญญา Lee,60,$617,Finance
+89,สุดา Lee,34,$2941,Operations
+90,Emma ใจดี,30,,Operations
+91,Emma แสงทอง,59,132486,Sales
+92,กัญญา Johnson,37,111736,Finance
+93,Mary Johnson,53,$3378,Finance
+94,ธนกร แสงทอง,30,$3542,Marketing
+95,สุดา แสงทอง,48,"92,278 บาท",Marketing
+96,มานี แสงทอง,41,"16,854 บาท",Operations
+97,ธนกร ใจดี,53,"31,551 บาท",Operations
+98,Sarah รักไทย,54,"77,746 บาท",Finance
+99,สมหญิง ศรีสุข,48,,Sales
+100,วิชัย Wilson,21,,Marketing
+101,วิชัย แสงทอง,44,74162,Marketing
+102,Michael ศรีสุข,45,$3043,Sales
+103,มานี แสงทอง,34,56171,IT
+104,วิชัย สุขสันต์,-3,138184,HR
+105,,36,134021,Sales
+106,ธนกร Wilson,30,73932,Operations
+107,ธนกร สุขสันต์,28,90657,Finance
+108,พิมพ์ใจ Johnson,50,129755,Sales
+109,Linda Smith,19,,Operations
+110,Robert Wilson,61,25546,IT
+111,Michael ศรีสุข,55,143902,Sales
+112,Linda Smith,24,101456,Finance
+113,พิมพ์ใจ Johnson,53,N/A,Sales
+114,John รักไทย,43,15301,Operations
+115,Michael Johnson,51,$3598,Finance
+116,สมหญิง แสงทอง,26,129849,Operations
+117,สมชาย Wilson,63,,Marketing
+118,,32,44743,Finance
+119,ประยุทธ์ Lee,36,86676,Finance
+120,Sarah แสงทอง,27,$2955,Marketing
+121,ประยุทธ์ รักไทย,44,$3726,Marketing
+122,สมชาย ศรีสุข,55,143356,IT
+123,Sarah Smith,52,$1818,IT
+124,กัญญา Wilson,44,N/A,Operations
+125,David Johnson,59,144847,Sales
+126,Robert Smith,46,,Finance
+127,,59,34615,Finance
+128,ธนกร Smith,43,101131,Operations
+129,David Smith,49,24410,Marketing
+130,พิมพ์ใจ แสงทอง,45,41347,Finance
+131,พิมพ์ใจ ใจดี,-10,"64,131 บาท",Finance
+132,James Johnson,29,"25,350 บาท",Marketing
+133,Olivia แสงทอง,55,,Finance
+134,Michael ศรีสุข,47,56412,Sales
+135,Mary Wilson,45,134756,HR
+136,David Lee,42,92561,Operations
+137,David ศรีสุข,-10,145214,HR
+138,กัญญา Wilson,32,80700,Operations
+139,ประยุทธ์ รักไทย,59,N/A,Finance
+140,,26,,HR
+141,Linda สุขสันต์,52,110907,Marketing
+142,ธนกร สุขสันต์,48,92369,Operations
+143,มานี Lee,27,74143,Operations
+144,David Brown,43,N/A,Marketing
+145,Mary ศรีสุข,58,43402,Operations
+146,สมชาย Wilson,53,$2998,IT
+147,Michael ศรีสุข,25,,Sales
+148,Sarah รักไทย,52,,Finance
+149,Emma Johnson,64,,Finance
+150,Sarah Wilson,35,N/A,HR
+151,Michael แสงทอง,24,111294,Marketing
+152,Mary ใจดี,30,134201,Sales
+153,Olivia ใจดี,39,"31,505 บาท",Marketing
+154,Emma แสงทอง,32,$1104,Marketing
+155,,27,80707,IT
+156,สมชาย สุขสันต์,-7,19136,IT
+157,ประยุทธ์ Johnson,65,N/A,Finance
+158,James Wilson,50,"95,623 บาท",Sales
+159,James ศรีสุข,19,N/A,Finance
+160,Linda รักไทย,46,N/A,Sales
+161,ประยุทธ์ รักไทย,57,100245,Finance
+162,James ศรีสุข,56,44992,Operations
+163,Emma แสงทอง,32,133882,Finance
+164,มานี Smith,60,"35,006 บาท",Operations
+165,วิชัย รักไทย,23,112687,IT
+166,Robert Brown,60,,HR
+167,Linda ใจดี,56,$924,Marketing
+168,ประยุทธ์ Lee,24,$2778,HR
+169,ธนกร Wilson,45,21882,Marketing
+170,ธนกร ใจดี,62,104082,HR
+171,,54,33241,IT
+172,สมชาย รักไทย,31,$2358,HR
+173,พิมพ์ใจ Smith,54,28791,IT
+174,Olivia ใจดี,35,126152,Finance
+175,Linda ศรีสุข,50,,Finance
+176,Robert Lee,37,N/A,Finance
+177,สมหญิง ใจดี,31,81982,HR
+178,สมชาย Lee,29,,Marketing
+179,James Brown,40,N/A,Operations
+180,,-9,127534,Marketing
+181,Linda ศรีสุข,19,60055,Marketing
+182,Mary รักไทย,24,"92,184 บาท",Finance
+183,David ศรีสุข,32,$1188,Sales
+184,มานี Brown,40,$3854,Operations
+185,กัญญา รักไทย,30,"35,036 บาท",Operations
+186,Sarah Lee,55,99727,Operations
+187,Michael รักไทย,58,$1625,Marketing
+188,James รักไทย,46,N/A,HR
+189,วิชัย รักไทย,50,$2877,Marketing
+190,สมหญิง Lee,54,99286,Marketing
+191,ประยุทธ์ ใจดี,39,37106,Marketing
+192,สมหญิง แสงทอง,46,56614,HR
+193,พิมพ์ใจ Johnson,39,28727,Operations
+194,วิชัย Smith,61,$1532,Operations
+195,Olivia สุขสันต์,55,106703,HR
+196,David สุขสันต์,23,$2042,Operations
+197,ประยุทธ์ Brown,60,109851,Sales
+198,สุดา แสงทอง,49,"33,030 บาท",IT
+199,มานี Brown,65,24895,Operations
+200,Olivia สุขสันต์,27,"105,812 บาท",Marketing
+201,สุดา Lee,-5,77267,Finance
+202,Michael แสงทอง,37,137949,IT
+203,Robert Lee,36,146833,Marketing
+204,สุดา แสงทอง,26,28678,Operations
+205,Mary Brown,63,47683,HR
+206,สุดา ศรีสุข,50,,Finance
+207,กัญญา Lee,19,118928,Marketing
+208,David รักไทย,19,$905,Operations
+209,ประยุทธ์ สุขสันต์,-3,51383,Operations
+210,Olivia ใจดี,19,"34,597 บาท",Marketing
+211,Olivia Brown,36,"30,970 บาท",Sales
+212,Olivia Lee,49,19308,Operations
+213,กัญญา สุขสันต์,18,78062,Marketing
+214,วิชัย Brown,22,147992,Marketing
+215,David Lee,-4,81492,Operations
+216,,40,"101,127 บาท",Operations
+217,Robert Smith,40,60898,Operations
+218,Sarah สุขสันต์,22,134977,Sales
+219,สมหญิง แสงทอง,38,119392,Marketing
+220,สมหญิง แสงทอง,21,102012,HR
+221,Mary Johnson,65,116356,HR
+222,Sarah Lee,51,"25,828 บาท",Operations
+223,Linda Wilson,29,99203,Sales
+224,พิมพ์ใจ ศรีสุข,63,131367,HR
+225,Mary Wilson,35,30036,Sales
+226,David Smith,65,23163,IT
+227,Michael ใจดี,33,111030,HR
+228,Robert ใจดี,61,112246,HR
+229,วิชัย Wilson,41,$3160,HR
+230,มานี ใจดี,49,45870,HR
+231,Michael แสงทอง,36,143765,IT
+232,วิชัย Lee,63,38013,Operations
+233,John Smith,53,93631,IT
+234,สุดา Smith,25,51405,IT
+235,สมชาย Smith,41,49018,Marketing
+236,วิชัย ศรีสุข,63,122687,Finance
+237,วิชัย สุขสันต์,59,N/A,Finance
+238,Mary สุขสันต์,53,62700,IT
+239,สมหญิง รักไทย,37,"57,291 บาท",Operations
+240,James ศรีสุข,34,"87,199 บาท",HR
+241,พิมพ์ใจ Wilson,50,55421,IT
+242,Olivia Smith,54,N/A,Sales
+243,Robert ศรีสุข,54,22939,Finance
+244,Emma ศรีสุข,37,121454,HR
+245,สมหญิง สุขสันต์,48,104179,Marketing
+246,John Smith,26,149998,Marketing
+247,กัญญา Lee,46,"27,689 บาท",Sales
+248,David Wilson,28,96976,IT
+249,Sarah Brown,37,38605,Finance
+250,กัญญา แสงทอง,21,N/A,Finance
+251,Sarah ศรีสุข,24,84329,Operations
+252,David Smith,-10,66027,HR
+253,วิชัย Johnson,53,"96,689 บาท",Operations
+254,ประยุทธ์ รักไทย,39,110841,IT
+255,James Johnson,20,N/A,Operations
+256,Sarah Brown,56,51642,HR
+257,John สุขสันต์,57,93442,Marketing
+258,James Brown,54,"17,180 บาท",HR
+259,มานี Johnson,64,21985,Marketing
+260,Robert Wilson,21,59698,Marketing
+261,Olivia Johnson,61,"90,047 บาท",Operations
+262,สมชาย Lee,27,68448,Finance
+263,Olivia Lee,65,51197,Marketing
+264,John Lee,38,135498,Marketing
+265,Mary ศรีสุข,30,88139,Marketing
+266,พิมพ์ใจ ศรีสุข,62,98110,Finance
+267,ธนกร ศรีสุข,61,118424,HR
+268,ประยุทธ์ ศรีสุข,-9,$2311,Operations
+269,Sarah แสงทอง,52,"88,664 บาท",Operations
+270,มานี Wilson,33,"102,796 บาท",Marketing
+271,กัญญา ใจดี,39,41357,Operations
+272,สมชาย Brown,28,139701,Finance
+273,พิมพ์ใจ Smith,21,38451,Operations
+274,Emma ใจดี,29,61081,Sales
+275,David Lee,65,90882,Sales
+276,,24,102829,HR
+277,Emma Brown,26,137688,HR
+278,มานี Smith,47,63810,Sales
+279,พิมพ์ใจ Wilson,30,"98,719 บาท",Finance
+280,James Smith,60,,IT
+281,กัญญา ใจดี,33,84990,HR
+282,Robert ใจดี,41,31285,Operations
+283,พิมพ์ใจ สุขสันต์,50,96521,Operations
+284,พิมพ์ใจ Smith,32,140352,IT
+285,Olivia Smith,53,72255,IT
+286,Olivia รักไทย,51,35474,Marketing
+287,Emma Brown,52,,HR
+288,Michael รักไทย,63,38839,Marketing
+289,สมหญิง Lee,44,30135,Marketing
+290,พิมพ์ใจ ใจดี,18,34144,Sales
+291,วิชัย Brown,22,138750,Sales
+292,สุดา สุขสันต์,64,125195,HR
+293,David Lee,42,$3296,Operations
+294,ประยุทธ์ Smith,52,$1021,Operations
+295,สมชาย ใจดี,47,126182,Marketing
+296,กัญญา แสงทอง,27,"110,030 บาท",Sales
+297,,57,19101,IT
+298,มานี Wilson,-1,27760,IT
+299,David Lee,31,29796,IT
+300,พิมพ์ใจ แสงทอง,64,99060,IT
+301,ประยุทธ์ Brown,37,"87,970 บาท",Marketing
+302,สุดา Johnson,21,114917,Marketing
+303,Linda Johnson,42,"85,507 บาท",Finance
+304,กัญญา ศรีสุข,27,30105,Marketing
+305,Linda Brown,42,"41,651 บาท",HR
+306,Michael Smith,64,28510,HR
+307,Olivia Wilson,-9,"114,837 บาท",Marketing
+308,Emma แสงทอง,39,$562,IT
+309,มานี Lee,62,68611,Finance
+310,Emma Smith,42,109177,HR
+311,James Lee,64,98947,IT
+312,Linda ใจดี,32,19251,HR
+313,Robert Wilson,36,,HR
+314,Robert แสงทอง,59,103490,HR
+315,Sarah Lee,64,59371,IT
+316,Sarah สุขสันต์,52,30396,Marketing
+317,,60,N/A,Sales
+318,กัญญา รักไทย,18,"74,770 บาท",HR
+319,Olivia Lee,19,N/A,Marketing
+320,สมชาย Brown,52,19493,Marketing
+321,Linda สุขสันต์,24,78168,IT
+322,ธนกร Smith,43,N/A,Finance
+323,กัญญา แสงทอง,23,23305,Sales
+324,David Brown,58,N/A,IT
+325,Linda Smith,24,26154,IT
+326,Robert Lee,22,88498,Marketing
+327,สมหญิง สุขสันต์,38,N/A,IT
+328,David รักไทย,54,"66,007 บาท",Operations
+329,John Johnson,26,35559,Marketing
+330,Mary ใจดี,32,104284,Marketing
+331,Olivia Johnson,38,N/A,HR
+332,Michael Lee,53,128206,IT
+333,David รักไทย,36,34269,Sales
+334,David สุขสันต์,38,$874,Sales
+335,Michael Smith,24,,IT
+336,Emma Brown,24,N/A,HR
+337,Olivia Wilson,42,N/A,Finance
+338,วิชัย Brown,33,59455,Operations
+339,ประยุทธ์ ศรีสุข,49,,IT
+340,Linda ศรีสุข,22,$1510,Operations
+341,Olivia Wilson,24,,Sales
+342,John Wilson,39,127883,Operations
+343,ประยุทธ์ ศรีสุข,62,"56,180 บาท",IT
+344,John ศรีสุข,58,78550,HR
+345,David Smith,54,"86,516 บาท",IT
+346,Emma ใจดี,47,69958,Finance
+347,วิชัย Johnson,26,78444,HR
+348,Linda Johnson,56,120068,Marketing
+349,Linda Brown,-5,37277,Sales
+350,Mary สุขสันต์,20,119757,HR
+351,Linda รักไทย,-6,"112,891 บาท",Marketing
+352,Robert แสงทอง,43,146194,IT
+353,สมชาย Lee,44,37506,Sales
+354,ประยุทธ์ Smith,47,141596,HR
+355,Michael Lee,37,N/A,Operations
+356,John รักไทย,28,78940,Marketing
+357,สุดา Smith,47,"68,090 บาท",Operations
+358,Linda Johnson,-1,132853,Marketing
+359,สมชาย แสงทอง,63,31400,Marketing
+360,Emma สุขสันต์,30,83774,Operations
+361,James Smith,57,$967,HR
+362,Michael Wilson,61,92973,Marketing
+363,ประยุทธ์ Smith,37,,HR
+364,James Johnson,26,125897,IT
+365,Emma สุขสันต์,49,"39,523 บาท",HR
+366,Olivia ใจดี,18,66151,Finance
+367,James Lee,49,131353,Finance
+368,Robert ใจดี,32,"51,025 บาท",IT
+369,สุดา Lee,49,44677,Marketing
+370,Emma Smith,20,130701,Marketing
+371,Linda รักไทย,59,93042,Sales
+372,Mary รักไทย,25,77113,IT
+373,Robert Smith,57,58511,Marketing
+374,อนันต์ แสงทอง,54,$1651,Marketing
+375,John ศรีสุข,35,149850,Operations
+376,ประยุทธ์ Johnson,35,48262,Operations
+377,กัญญา สุขสันต์,33,117944,Finance
+378,ธนกร Johnson,22,39404,Finance
+379,ธนกร Smith,49,$510,Operations
+380,Michael Smith,52,$2259,IT
+381,John ศรีสุข,54,,Finance
+382,สมหญิง ใจดี,47,N/A,IT
+383,สมชาย Johnson,62,94132,IT
+384,ธนกร รักไทย,34,,Operations
+385,สุดา ใจดี,37,76379,Finance
+386,มานี ใจดี,22,,IT
+387,Michael ใจดี,-5,125707,Operations
+388,วิชัย แสงทอง,64,42053,HR
+389,พิมพ์ใจ สุขสันต์,26,52448,Sales
+390,สมชาย Wilson,46,$1372,Operations
+391,Linda Wilson,31,,Sales
+392,มานี Wilson,40,97445,IT
+393,วิชัย แสงทอง,56,89690,Operations
+394,,37,"94,551 บาท",Marketing
+395,David ศรีสุข,33,44555,IT
+396,Olivia รักไทย,18,97961,IT
+397,Robert Johnson,61,"76,736 บาท",Sales
+398,,34,"22,925 บาท",Finance
+399,James Johnson,43,,Marketing
+400,ประยุทธ์ ศรีสุข,23,68267,IT
+401,David Wilson,59,32331,HR
+402,กัญญา ใจดี,45,,Marketing
+403,พิมพ์ใจ สุขสันต์,63,,Sales
+404,Mary Brown,64,"63,741 บาท",IT
+405,ธนกร รักไทย,19,$2258,HR
+406,ธนกร Wilson,49,109404,Sales
+407,Robert สุขสันต์,34,45234,IT
+408,สมชาย ใจดี,18,"76,835 บาท",HR
+409,ประยุทธ์ สุขสันต์,20,124935,IT
+410,Linda Smith,22,46300,Marketing
+411,สมหญิง สุขสันต์,51,120100,Sales
+412,พิมพ์ใจ ศรีสุข,53,111709,IT
+413,พิมพ์ใจ Wilson,41,144331,IT
+414,Emma แสงทอง,44,N/A,Marketing
+415,สมชาย Smith,-4,95612,Sales
+416,กัญญา Johnson,21,52322,Operations
+417,สมหญิง แสงทอง,51,112646,Finance
+418,วิชัย Wilson,26,118376,Sales
+419,สมหญิง Johnson,26,"49,208 บาท",HR
+420,David Smith,35,"41,569 บาท",IT
+421,Robert รักไทย,28,97321,Finance
+422,Mary แสงทอง,47,"30,717 บาท",Sales
+423,พิมพ์ใจ Wilson,-5,,Operations
+424,Mary Johnson,61,"37,789 บาท",Sales
+425,Michael Brown,33,,Sales
+426,ประยุทธ์ รักไทย,-7,,Finance
+427,วิชัย Wilson,22,N/A,Sales
+428,Michael สุขสันต์,39,,Finance
+429,Robert Johnson,43,115330,Operations
+430,Mary แสงทอง,35,"34,481 บาท",Sales
+431,Olivia แสงทอง,49,140575,Sales
+432,David สุขสันต์,59,80312,Operations
+433,Emma ใจดี,63,$2730,Finance
+434,Robert Brown,35,"56,795 บาท",Marketing
+435,ธนกร ใจดี,48,76017,IT
+436,กัญญา ศรีสุข,65,N/A,IT
+437,David Smith,29,"92,662 บาท",HR
+438,Mary Wilson,-5,52251,Marketing
+439,Sarah Brown,49,N/A,Sales
+440,กัญญา ใจดี,18,$3015,IT
+441,John สุขสันต์,38,N/A,IT
+442,ประยุทธ์ รักไทย,41,112934,Operations
+443,David Wilson,37,$1145,Operations
+444,Sarah Smith,53,108539,IT
+445,สุดา Johnson,62,"38,292 บาท",Operations
+446,,54,$3657,Marketing
+447,,57,"89,127 บาท",Sales
+448,ประยุทธ์ Smith,33,$1808,IT
+449,วิชัย Smith,34,"105,855 บาท",Sales
+450,มานี ใจดี,-3,58604,Finance
+451,David Smith,24,74135,IT
+452,สมหญิง ศรีสุข,-6,34451,HR
+453,David สุขสันต์,53,39406,HR
+454,Olivia Lee,45,58253,Marketing
+455,สุดา ใจดี,31,122290,Operations
+456,Emma ศรีสุข,37,"21,505 บาท",Finance
+457,Sarah สุขสันต์,18,92214,Operations
+458,Sarah แสงทอง,31,"53,248 บาท",Sales
+459,มานี ศรีสุข,48,84469,Sales
+460,David สุขสันต์,42,$2325,Sales
+461,Michael ศรีสุข,35,54617,Operations
+462,วิชัย Smith,44,74641,Marketing
+463,David Brown,52,139472,Marketing
+464,Sarah ศรีสุข,63,N/A,Marketing
+465,Robert Wilson,46,"36,910 บาท",IT
+466,ประยุทธ์ ใจดี,61,53765,Marketing
+467,วิชัย รักไทย,43,87404,Marketing
+468,สมชาย Wilson,44,,IT
+469,Robert Wilson,24,41474,HR
+470,Mary Johnson,59,139006,Sales
+471,David สุขสันต์,61,25166,Finance
+472,John แสงทอง,-3,112633,Sales
+473,พิมพ์ใจ ศรีสุข,49,40747,IT
+474,Michael Smith,44,38406,IT
+475,Linda Lee,41,56673,Sales
+476,James Johnson,51,22588,IT
+477,อนันต์ ใจดี,47,N/A,HR
+478,ธนกร Smith,50,$1007,Operations
+479,,56,139408,Marketing
+480,Mary สุขสันต์,34,38695,HR
+481,,-1,71182,IT
+482,อนันต์ ศรีสุข,50,N/A,Operations
+483,,59,"119,970 บาท",Sales
+484,Olivia ศรีสุข,63,126098,Finance
+485,Michael ศรีสุข,37,119111,Marketing
+486,James Smith,56,93243,Operations
+487,วิชัย Smith,58,$1634,HR
+488,พิมพ์ใจ แสงทอง,33,120931,Operations
+489,ประยุทธ์ ใจดี,36,"69,862 บาท",Finance
+490,สมหญิง Wilson,54,104959,Operations
+491,Emma Lee,60,$1729,IT
+492,Emma สุขสันต์,48,,HR
+493,Emma สุขสันต์,39,73262,HR
+494,พิมพ์ใจ Johnson,39,$2898,HR
+495,มานี Lee,58,33668,Finance
+496,James รักไทย,42,123293,Sales
+497,ประยุทธ์ สุขสันต์,39,134949,IT
+498,สุดา รักไทย,58,97159,Operations
+499,Michael ศรีสุข,28,56532,Finance
+500,วิชัย สุขสันต์,58,127466,Finance
+501,สมหญิง Brown,41,99466,Marketing
+502,สมชาย แสงทอง,40,$920,Finance
+503,พิมพ์ใจ สุขสันต์,20,"53,119 บาท",Finance
+504,Olivia Brown,61,104845,Finance
+505,อนันต์ สุขสันต์,43,N/A,IT
+506,ประยุทธ์ แสงทอง,55,47286,HR
+507,สมหญิง Johnson,34,27736,Marketing
+508,มานี ใจดี,-9,114681,Sales
+509,Sarah สุขสันต์,61,93935,Finance
+510,James ศรีสุข,62,,Sales
+511,Olivia รักไทย,24,67363,HR
+512,อนันต์ Smith,36,"86,845 บาท",Finance
+513,Sarah Smith,18,43948,Marketing
+514,ประยุทธ์ รักไทย,22,41552,HR
+515,Michael ศรีสุข,21,,IT
+516,พิมพ์ใจ Smith,38,45382,Sales
+517,สมหญิง ใจดี,60,101156,HR
+518,Olivia ศรีสุข,23,$1903,IT
+519,David Lee,42,140369,Finance
+520,สุดา รักไทย,64,N/A,IT
+521,Robert Lee,61,114549,HR
+522,ประยุทธ์ Lee,25,130523,Sales
+523,John ใจดี,61,73716,Operations
+524,James Brown,57,,Operations
+525,Sarah Smith,59,$3936,Marketing
+526,Olivia ใจดี,-8,138021,Finance
+527,วิชัย Lee,39,28199,Marketing
+528,David Johnson,23,132466,Sales
+529,Michael Smith,49,19658,Sales
+530,สมหญิง Brown,23,94848,Marketing
+531,Michael Smith,21,134133,HR
+532,Olivia Wilson,60,$2353,Sales
+533,กัญญา ใจดี,58,91541,Marketing
+534,มานี ใจดี,49,,Operations
+535,Linda รักไทย,30,"66,497 บาท",IT
+536,อนันต์ Smith,44,N/A,Operations
+537,Robert รักไทย,46,147172,IT
+538,สมชาย Brown,53,141597,Marketing
+539,สุดา Wilson,26,,Operations
+540,John Brown,44,80074,HR
+541,John ศรีสุข,26,,Marketing
+542,James ศรีสุข,53,71975,IT
+543,พิมพ์ใจ Smith,26,61612,Marketing
+544,John รักไทย,53,124439,Operations
+545,Emma ศรีสุข,45,42910,Sales
+546,สมหญิง ใจดี,28,80683,IT
+547,พิมพ์ใจ แสงทอง,20,$2353,Sales
+548,Emma แสงทอง,53,$2592,Operations
+549,สมหญิง Johnson,61,$2761,Sales
+550,,57,131146,IT
+551,Mary Wilson,56,"110,015 บาท",IT
+552,สุดา รักไทย,29,46287,Finance
+553,,34,,Marketing
+554,สมชาย Smith,27,N/A,HR
+555,Olivia ศรีสุข,54,34105,Operations
+556,กัญญา สุขสันต์,50,,Marketing
+557,วิชัย Smith,31,101787,HR
+558,Olivia Brown,53,17307,Sales
+559,Michael แสงทอง,57,78917,Sales
+560,John Johnson,25,$2712,Operations
+561,James Smith,50,26495,HR
+562,อนันต์ Smith,24,"116,360 บาท",Marketing
+563,วิชัย แสงทอง,31,126203,Sales
+564,Linda รักไทย,27,N/A,Operations
+565,วิชัย รักไทย,34,74675,HR
+566,Michael Johnson,19,$984,Marketing
+567,,22,26931,Operations
+568,Mary Brown,61,$854,HR
+569,Michael Johnson,60,N/A,IT
+570,ประยุทธ์ Johnson,52,"98,105 บาท",IT
+571,Mary ใจดี,53,,Sales
+572,,52,37315,HR
+573,Mary แสงทอง,59,52343,IT
+574,Olivia ศรีสุข,29,29257,Marketing
+575,Emma รักไทย,22,"40,875 บาท",Operations
+576,John Smith,59,"52,373 บาท",Marketing
+577,อนันต์ Smith,39,95130,Operations
+578,Robert Wilson,38,59207,Sales
+579,กัญญา Johnson,41,,Operations
+580,Sarah Lee,37,43529,IT
+581,วิชัย ศรีสุข,26,66493,HR
+582,วิชัย รักไทย,50,121203,Marketing
+583,สมหญิง Brown,52,53963,HR
+584,Robert ศรีสุข,50,119014,HR
+585,กัญญา Wilson,50,,IT
+586,Robert สุขสันต์,48,25595,IT
+587,กัญญา รักไทย,32,N/A,IT
+588,Mary Johnson,47,25460,Operations
+589,James ศรีสุข,34,60573,Finance
+590,Mary Wilson,22,113652,IT
+591,Mary Smith,48,16729,Marketing
+592,Michael สุขสันต์,50,70447,IT
+593,Mary Wilson,25,123688,HR
+594,Sarah Lee,55,"68,857 บาท",Sales
+595,ประยุทธ์ Wilson,26,25273,Marketing
+596,สุดา ศรีสุข,51,19881,Operations
+597,พิมพ์ใจ รักไทย,56,141266,IT
+598,Linda Wilson,55,62679,Marketing
+599,ธนกร สุขสันต์,39,33046,IT
+600,ประยุทธ์ รักไทย,-2,147214,Operations
+601,ประยุทธ์ Wilson,48,25233,Marketing
+602,มานี รักไทย,26,15314,Operations
+603,James Johnson,20,127448,IT
+604,Sarah Johnson,65,40615,Finance
+605,Sarah แสงทอง,23,"86,267 บาท",Finance
+606,สมชาย ใจดี,25,113311,Operations
+607,John Johnson,27,81488,HR
+608,Linda Wilson,35,119190,IT
+609,Emma Lee,53,81526,HR
+610,David สุขสันต์,60,,IT
+611,สุดา รักไทย,43,28645,IT
+612,สมชาย รักไทย,48,129131,Sales
+613,กัญญา Smith,20,120026,Marketing
+614,พิมพ์ใจ Wilson,29,130073,Sales
+615,James ศรีสุข,56,75731,Marketing
+616,สมหญิง Smith,18,37765,HR
+617,Mary Johnson,30,32987,Sales
+618,Emma Wilson,35,"40,496 บาท",Finance
+619,Robert ใจดี,44,33975,Marketing
+620,มานี Brown,52,80573,Operations
+621,David Wilson,33,135284,Operations
+622,Robert ใจดี,34,N/A,Operations
+623,กัญญา แสงทอง,44,17548,Operations
+624,กัญญา ศรีสุข,61,104651,Sales
+625,สุดา Lee,31,85536,IT
+626,อนันต์ Lee,33,84574,IT
+627,กัญญา Wilson,24,,Sales
+628,Sarah Wilson,-2,141429,HR
+629,Sarah Wilson,49,"115,173 บาท",Marketing
+630,กัญญา Wilson,51,140388,Marketing
+631,,61,134851,Sales
+632,Michael Smith,18,114464,Marketing
+633,Mary Wilson,29,77164,HR
+634,Olivia Smith,49,124862,Operations
+635,Mary Johnson,29,74917,Sales
+636,กัญญา Brown,42,"119,862 บาท",Operations
+637,สมชาย สุขสันต์,26,97766,Finance
+638,Emma Wilson,-9,30738,IT
+639,Sarah รักไทย,39,"62,226 บาท",Marketing
+640,ธนกร Smith,-9,$3283,Marketing
+641,Robert Brown,36,$3257,Marketing
+642,Michael รักไทย,36,52971,IT
+643,John Johnson,54,33702,Sales
+644,กัญญา Smith,36,118666,HR
+645,Mary Wilson,46,63204,Sales
+646,กัญญา ศรีสุข,62,70200,IT
+647,มานี รักไทย,48,21911,Finance
+648,วิชัย รักไทย,27,,Finance
+649,กัญญา ศรีสุข,26,,IT
+650,,38,137471,Marketing
+651,Emma Lee,62,134680,Operations
+652,Robert Johnson,58,106008,Finance
+653,วิชัย Lee,44,"54,789 บาท",Sales
+654,,26,$2421,Marketing
+655,,48,"115,384 บาท",Finance
+656,Olivia แสงทอง,53,$2186,Marketing
+657,กัญญา สุขสันต์,59,$2049,IT
+658,Linda แสงทอง,57,86267,HR
+659,Emma ศรีสุข,22,"52,957 บาท",Sales
+660,Olivia Lee,57,99054,Sales
+661,Emma ใจดี,24,"31,389 บาท",Operations
+662,สมชาย แสงทอง,18,104630,Finance
+663,Sarah Smith,20,$3955,IT
+664,David รักไทย,29,"47,778 บาท",Finance
+665,มานี แสงทอง,46,"19,392 บาท",IT
+666,มานี Brown,31,96817,HR
+667,สมหญิง Brown,34,93332,IT
+668,สมหญิง แสงทอง,33,100069,Sales
+669,ธนกร Wilson,33,N/A,Sales
+670,Sarah Wilson,23,"80,525 บาท",Sales
+671,John ใจดี,59,,Marketing
+672,ประยุทธ์ Lee,53,106047,Finance
+673,สมชาย Johnson,26,"20,175 บาท",Finance
+674,Emma ศรีสุข,49,"39,461 บาท",Marketing
+675,Michael ศรีสุข,56,57033,Sales
+676,Michael ศรีสุข,52,$502,Operations
+677,สุดา ใจดี,41,77596,HR
+678,Emma Johnson,61,55404,Marketing
+679,Linda Smith,51,26475,IT
+680,สมหญิง แสงทอง,30,,Marketing
+681,David Lee,62,27867,HR
+682,วิชัย ใจดี,31,35960,Finance
+683,สมหญิง Smith,44,30283,Marketing
+684,สมหญิง รักไทย,22,40459,Sales
+685,Emma Johnson,51,61897,Marketing
+686,Linda รักไทย,54,$2378,Operations
+687,มานี สุขสันต์,53,103476,Operations
+688,Olivia Lee,38,100106,HR
+689,Linda Smith,54,113320,Marketing
+690,ธนกร Smith,46,15051,Operations
+691,,19,94125,Sales
+692,กัญญา แสงทอง,19,87340,Marketing
+693,Robert Wilson,20,55922,IT
+694,Robert แสงทอง,37,,Finance
+695,อนันต์ รักไทย,48,"105,386 บาท",Operations
+696,มานี Wilson,20,115020,Sales
+697,John Smith,45,46598,IT
+698,Olivia ใจดี,58,$1748,Marketing
+699,,27,$3358,IT
+700,David Lee,54,73218,Finance
+701,David สุขสันต์,23,27926,Marketing
+702,วิชัย Johnson,62,,IT
+703,อนันต์ Lee,54,"95,739 บาท",Operations
+704,กัญญา รักไทย,45,$2859,Sales
+705,Linda Johnson,30,$2932,Operations
+706,,40,130922,Marketing
+707,สมหญิง แสงทอง,41,,Operations
+708,มานี ใจดี,57,90414,Sales
+709,มานี ศรีสุข,19,$3531,Marketing
+710,Emma Brown,53,52053,Operations
+711,สมชาย Johnson,60,81966,IT
+712,อนันต์ Wilson,47,17184,Sales
+713,ธนกร Smith,19,"100,119 บาท",Finance
+714,David Brown,24,142051,Marketing
+715,สุดา แสงทอง,47,20633,Sales
+716,James ศรีสุข,43,19816,HR
+717,Mary ศรีสุข,50,"23,127 บาท",Operations
+718,David ใจดี,35,"59,798 บาท",Finance
+719,วิชัย Johnson,61,74618,Finance
+720,ประยุทธ์ Johnson,56,$2720,IT
+721,ประยุทธ์ Wilson,30,96002,Operations
+722,James สุขสันต์,27,56431,HR
+723,Emma รักไทย,27,98542,Finance
+724,พิมพ์ใจ Lee,58,86774,IT
+725,มานี สุขสันต์,57,75532,Marketing
+726,สมชาย Smith,48,,Marketing
+727,Mary สุขสันต์,49,57935,IT
+728,Linda ใจดี,44,"102,993 บาท",IT
+729,วิชัย สุขสันต์,46,143435,Operations
+730,Michael แสงทอง,20,114712,Operations
+731,Olivia Wilson,51,25095,Marketing
+732,Michael ใจดี,33,118707,Operations
+733,,58,64768,HR
+734,พิมพ์ใจ ศรีสุข,45,"22,149 บาท",Operations
+735,ประยุทธ์ Lee,46,,Marketing
+736,Robert Brown,44,$602,IT
+737,อนันต์ Lee,38,57990,Operations
+738,วิชัย รักไทย,58,$2645,Operations
+739,James Wilson,42,26509,IT
+740,Robert สุขสันต์,27,"108,329 บาท",Sales
+741,พิมพ์ใจ Lee,29,,IT
+742,สมชาย Wilson,18,145716,Marketing
+743,Olivia Lee,55,133944,Finance
+744,Olivia Wilson,-2,"97,396 บาท",Marketing
+745,อนันต์ ใจดี,21,24626,IT
+746,Robert Wilson,23,N/A,Finance
+747,สุดา ศรีสุข,62,61509,Finance
+748,Mary ใจดี,37,$2052,Sales
+749,Emma รักไทย,26,,HR
+750,Linda Brown,31,43652,Marketing
+751,James รักไทย,62,90284,Finance
+752,John ศรีสุข,57,$1031,Marketing
+753,James Lee,29,76006,Operations
+754,อนันต์ ใจดี,47,45913,Operations
+755,Olivia Johnson,39,$3801,Operations
+756,อนันต์ ศรีสุข,22,$2575,Marketing
+757,สมชาย รักไทย,39,$2830,Marketing
+758,สุดา แสงทอง,39,140595,Finance
+759,ประยุทธ์ Lee,47,102846,Finance
+760,Linda ใจดี,37,97707,Marketing
+761,อนันต์ Wilson,40,N/A,IT
+762,สมชาย Smith,58,58507,Marketing
+763,สุดา Wilson,37,97444,Operations
+764,,49,112408,Finance
+765,พิมพ์ใจ แสงทอง,29,,Sales
+766,วิชัย Lee,48,55390,IT
+767,Sarah Brown,38,,Sales
+768,James สุขสันต์,20,45365,Sales
+769,สมหญิง Wilson,39,27095,Sales
+770,พิมพ์ใจ ใจดี,37,70009,HR
+771,พิมพ์ใจ ศรีสุข,46,86474,IT
+772,มานี ใจดี,53,69153,Marketing
+773,John ศรีสุข,63,79179,IT
+774,Olivia Smith,21,,Finance
+775,สมหญิง รักไทย,23,61919,Operations
+776,Robert Lee,37,$1311,Operations
+777,Emma รักไทย,47,39357,Operations
+778,Michael ศรีสุข,63,138350,IT
+779,ประยุทธ์ Wilson,41,$3365,Operations
+780,John Lee,22,107128,Finance
+781,สุดา ศรีสุข,56,148155,Sales
+782,มานี Smith,22,135841,Finance
+783,กัญญา Wilson,28,115615,Sales
+784,Robert Johnson,45,104705,Marketing
+785,สุดา รักไทย,63,142567,Sales
+786,Michael Smith,46,"68,188 บาท",Sales
+787,Olivia Johnson,59,38732,IT
+788,Robert ใจดี,60,,Marketing
+789,Olivia Wilson,31,97994,HR
+790,พิมพ์ใจ Johnson,40,17128,Marketing
+791,David สุขสันต์,21,$2748,Sales
+792,,40,,HR
+793,กัญญา Johnson,43,115346,Finance
+794,Emma แสงทอง,48,,Marketing
+795,Mary Johnson,60,,Sales
+796,สมชาย สุขสันต์,49,50592,Sales
+797,Linda Lee,62,126595,Marketing
+798,James Johnson,46,$1424,IT
+799,สมชาย Wilson,64,"80,762 บาท",HR
+800,Emma Wilson,20,111620,Sales
+801,วิชัย สุขสันต์,51,88248,Finance
+802,James Wilson,48,35468,Operations
+803,Robert ศรีสุข,39,17826,Finance
+804,Sarah Wilson,44,$3769,HR
+805,สมหญิง Wilson,64,83273,Sales
+806,Robert สุขสันต์,60,22156,HR
+807,ประยุทธ์ Brown,35,"95,713 บาท",HR
+808,ธนกร ใจดี,56,"92,564 บาท",Operations
+809,Michael Smith,34,76917,Finance
+810,James ใจดี,23,55409,Finance
+811,Linda Johnson,46,58852,IT
+812,Mary ใจดี,25,N/A,Finance
+813,พิมพ์ใจ Lee,52,"104,589 บาท",Operations
+814,ธนกร สุขสันต์,45,N/A,Finance
+815,John Brown,20,,Marketing
+816,Linda Wilson,35,$1593,Sales
+817,Robert Johnson,61,66098,Marketing
+818,สุดา Smith,61,N/A,Sales
+819,,24,107147,IT
+820,ธนกร แสงทอง,-1,,Marketing
+821,อนันต์ Wilson,63,37645,Marketing
+822,Robert สุขสันต์,62,"53,609 บาท",Finance
+823,วิชัย Lee,35,99778,HR
+824,วิชัย ศรีสุข,42,$746,HR
+825,ธนกร สุขสันต์,49,67604,Marketing
+826,Sarah รักไทย,45,"99,323 บาท",Sales
+827,ธนกร รักไทย,-9,80692,Finance
+828,,59,24918,Operations
+829,ประยุทธ์ Smith,54,N/A,Operations
+830,Sarah Lee,64,33376,Marketing
+831,David Lee,52,109088,HR
+832,David ใจดี,59,,Marketing
+833,John รักไทย,36,61299,Marketing
+834,,30,"66,131 บาท",Sales
+835,Mary Lee,58,64666,IT
+836,,-1,"65,956 บาท",Sales
+837,พิมพ์ใจ Lee,46,19303,Sales
+838,John ใจดี,31,135159,Operations
+839,Emma สุขสันต์,32,24667,Operations
+840,สมชาย Lee,57,N/A,Operations
+841,สมชาย สุขสันต์,37,40504,Finance
+842,Robert รักไทย,24,,Marketing
+843,กัญญา รักไทย,45,$3923,Operations
+844,John รักไทย,54,99302,IT
+845,Robert สุขสันต์,25,"114,293 บาท",Finance
+846,Mary Brown,33,25668,IT
+847,Olivia Johnson,19,36160,Sales
+848,,63,89378,Finance
+849,Sarah สุขสันต์,58,"74,037 บาท",Finance
+850,สุดา Wilson,56,"80,521 บาท",Marketing
+851,พิมพ์ใจ Smith,53,"30,401 บาท",Marketing
+852,Olivia Smith,52,136691,Operations
+853,ธนกร ใจดี,27,139364,Finance
+854,สมหญิง ใจดี,36,"47,949 บาท",HR
+855,Michael ใจดี,21,61107,IT
+856,Sarah Brown,33,100451,Finance
+857,John แสงทอง,38,"46,079 บาท",Operations
+858,อนันต์ Johnson,22,141984,Sales
+859,ประยุทธ์ แสงทอง,47,"63,953 บาท",IT
+860,อนันต์ Smith,30,$631,Operations
+861,ธนกร สุขสันต์,47,59879,HR
+862,พิมพ์ใจ Wilson,58,59547,Marketing
+863,กัญญา รักไทย,51,71739,Marketing
+864,Michael ศรีสุข,-4,79658,IT
+865,Robert แสงทอง,55,16331,Finance
+866,สมหญิง Lee,50,N/A,Marketing
+867,มานี Lee,23,18256,Operations
+868,อนันต์ สุขสันต์,33,38784,Sales
+869,พิมพ์ใจ สุขสันต์,54,21399,Finance
+870,ประยุทธ์ Johnson,41,15357,Operations
+871,John Brown,-4,69302,Operations
+872,John ใจดี,61,$711,Sales
+873,Michael Wilson,-5,"88,241 บาท",Operations
+874,อนันต์ สุขสันต์,33,140434,Operations
+875,Robert แสงทอง,32,$1595,Marketing
+876,ธนกร ใจดี,40,146452,Marketing
+877,Sarah Brown,52,133483,Marketing
+878,วิชัย แสงทอง,47,,Finance
+879,พิมพ์ใจ รักไทย,35,,IT
+880,อนันต์ Brown,19,"104,443 บาท",Marketing
+881,Sarah Smith,65,91419,IT
+882,กัญญา Brown,44,100539,Finance
+883,James Brown,37,95345,IT
+884,กัญญา Lee,36,27404,IT
+885,Michael สุขสันต์,28,89775,IT
+886,ประยุทธ์ สุขสันต์,20,48154,Finance
+887,สุดา แสงทอง,20,105137,IT
+888,Emma สุขสันต์,25,121053,Finance
+889,Michael Smith,65,148014,HR
+890,พิมพ์ใจ Lee,54,130895,HR
+891,Sarah ใจดี,53,,Sales
+892,กัญญา Lee,38,N/A,Operations
+893,James แสงทอง,35,"25,956 บาท",Marketing
+894,วิชัย Brown,49,$2978,Marketing
+895,Mary Johnson,45,$2027,Sales
+896,Mary ศรีสุข,53,,Operations
+897,Linda Lee,64,126105,Operations
+898,ประยุทธ์ Wilson,27,"77,208 บาท",Marketing
+899,วิชัย Wilson,23,N/A,Operations
+900,Linda สุขสันต์,63,50894,IT
+901,David ศรีสุข,20,94165,Marketing
+902,Emma Lee,18,,HR
+903,Sarah รักไทย,36,143945,Operations
+904,สมชาย รักไทย,49,32491,Marketing
+905,Robert Lee,34,139791,Operations
+906,Mary Brown,19,57689,Marketing
+907,John Lee,26,$716,HR
+908,Mary ใจดี,51,35139,Marketing
+909,สุดา รักไทย,28,97892,Operations
+910,ธนกร Smith,55,$1088,Sales
+911,พิมพ์ใจ Smith,44,$1167,Sales
+912,James แสงทอง,53,44875,Finance
+913,วิชัย รักไทย,19,96677,Operations
+914,Michael Wilson,39,"54,935 บาท",Sales
+915,มานี แสงทอง,62,,IT
+916,อนันต์ สุขสันต์,45,44287,Sales
+917,,45,N/A,Sales
+918,,55,N/A,Sales
+919,สมหญิง รักไทย,18,47451,Marketing
+920,อนันต์ สุขสันต์,19,,Operations
+921,Robert Smith,50,78392,Marketing
+922,มานี Wilson,51,"40,106 บาท",HR
+923,Emma ใจดี,24,147171,Operations
+924,Robert สุขสันต์,24,"61,507 บาท",Finance
+925,James แสงทอง,38,,Sales
+926,Sarah Smith,53,36560,HR
+927,David ศรีสุข,65,$3945,Finance
+928,Linda ศรีสุข,45,"24,123 บาท",Finance
+929,Mary สุขสันต์,-3,118905,Finance
+930,วิชัย รักไทย,43,41665,Operations
+931,สุดา รักไทย,30,$2936,Finance
+932,Linda Lee,63,86558,Operations
+933,Mary Lee,43,149064,HR
+934,Michael รักไทย,49,50286,Sales
+935,สมหญิง รักไทย,19,115304,Marketing
+936,ประยุทธ์ ศรีสุข,24,144024,Finance
+937,Sarah Lee,52,$2714,Marketing
+938,,45,46230,Finance
+939,David Lee,20,"101,430 บาท",HR
+940,สุดา Lee,37,142783,Sales
+941,Sarah Brown,54,55975,Marketing
+942,ธนกร Lee,42,107474,HR
+943,สมชาย Wilson,-5,$3539,Marketing
+944,,39,$2253,HR
+945,Linda Smith,33,"99,945 บาท",HR
+946,วิชัย ศรีสุข,28,N/A,HR
+947,,45,125407,HR
+948,,19,114021,Marketing
+949,Robert รักไทย,24,68977,HR
+950,John สุขสันต์,41,67889,Finance
+951,วิชัย Brown,34,N/A,Marketing
+952,กัญญา Wilson,23,39833,Marketing
+953,วิชัย Wilson,48,106046,Sales
+954,พิมพ์ใจ Brown,45,97143,IT
+955,ธนกร Wilson,60,62343,Sales
+956,James สุขสันต์,31,137498,HR
+957,Emma Wilson,45,30697,Marketing
+958,Michael สุขสันต์,65,93715,Finance
+959,วิชัย แสงทอง,35,57096,HR
+960,กัญญา Johnson,27,"47,189 บาท",HR
+961,Emma Johnson,20,"50,744 บาท",IT
+962,,35,61133,Operations
+963,Sarah ใจดี,23,$1720,Sales
+964,Linda Smith,23,$3939,Operations
+965,กัญญา รักไทย,50,81009,Finance
+966,กัญญา Wilson,38,$2893,Operations
+967,กัญญา Johnson,24,"50,985 บาท",Finance
+968,Robert ใจดี,41,44612,HR
+969,Sarah แสงทอง,27,$3431,HR
+970,สมชาย Wilson,-10,77829,HR
+971,พิมพ์ใจ Smith,61,,IT
+972,David ใจดี,43,81986,HR
+973,กัญญา ศรีสุข,28,98147,Operations
+974,สมหญิง ศรีสุข,49,123255,HR
+975,มานี สุขสันต์,50,N/A,Finance
+976,Emma Smith,19,63166,Operations
+977,ประยุทธ์ ใจดี,58,$2858,Sales
+978,กัญญา Brown,59,122561,HR
+979,ประยุทธ์ ศรีสุข,55,88871,IT
+980,Mary สุขสันต์,42,73847,Sales
+981,Emma Wilson,23,66974,HR
+982,สุดา ใจดี,45,54125,Sales
+983,สุดา Wilson,63,133936,Operations
+984,กัญญา แสงทอง,35,"79,771 บาท",Finance
+985,อนันต์ Wilson,36,64640,Finance
+986,ประยุทธ์ ใจดี,34,"74,110 บาท",IT
+987,Michael รักไทย,-8,119216,Operations
+988,David Johnson,34,N/A,Marketing
+989,John แสงทอง,40,26930,Sales
+990,Olivia Johnson,43,49665,Marketing
+991,,28,103913,Finance
+992,John Brown,34,,Sales
+993,Sarah ศรีสุข,45,"49,500 บาท",Marketing
+994,ธนกร Brown,28,$2512,IT
+995,Michael ใจดี,21,"19,700 บาท",Finance
+996,Michael Johnson,49,N/A,HR
+997,Emma Lee,25,53811,Sales
+998,อนันต์ ศรีสุข,28,86510,Marketing
+999,Robert แสงทอง,18,62335,Finance
+1000,กัญญา Lee,39,N/A,Operations
